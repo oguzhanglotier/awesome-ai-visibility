@@ -28,6 +28,7 @@ This list favours things that are **measured and checkable** over opinion. Where
 Products that measure whether assistants name you, track it over time, and show which sources feed the answers. Open a PR to add one.
 
 - [Glotier](https://glotier.com) — affordable AI-visibility measurement across ChatGPT, Gemini and Perplexity, with a free page-level readiness check. Publishes its method and its own numbers. (Maintainer of this list, see disclosure below.)
+- [Parse](https://parse.gl/) - AI brand visibility analytics for ChatGPT and Google AI Overviews, with competitor benchmarking and cited-source diagnostics. Publishes a free public brand index and rankings without an account, plus a metric library documenting how each score is calculated.
 - [Profound](https://www.tryprofound.com) — enterprise answer-engine analytics and monitoring.
 - [Otterly.ai](https://otterly.ai) — AI search monitoring: mentions, links and sentiment across engines.
 - [Scrunch AI](https://www.scrunch.com) — AI visibility and brand-presence tracking, enterprise-focused.
