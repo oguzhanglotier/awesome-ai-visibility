@@ -88,6 +88,7 @@ Note: a whole-site `Disallow` for the group matching an agent is a block; a path
 
 - [r/SEO](https://www.reddit.com/r/SEO/) and its GEO threads.
 - [Indie Hackers](https://www.indiehackers.com) — founders sharing what AI-search experiments actually moved.
+- [The GEO Community](https://thegeocommunity.com/) — Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
 
 ## Contributing
 
