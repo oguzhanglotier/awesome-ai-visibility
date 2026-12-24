@@ -31,6 +31,7 @@ Products that measure whether assistants name you, track it over time, and show 
 - [Profound](https://www.tryprofound.com) — enterprise answer-engine analytics and monitoring.
 - [Otterly.ai](https://otterly.ai) — AI search monitoring: mentions, links and sentiment across engines.
 - [Scrunch AI](https://www.scrunch.com) — AI visibility and brand-presence tracking, enterprise-focused.
+- [Am I the Answer](https://amitheanswer.com) — AI visibility audit for local service businesses: puts their customer questions to ChatGPT, Perplexity, Google AI Overviews and Claude, keeps every answer word for word, and reports whether the business is named, which competitors are recommended instead, and what to fix. Has a free check.
 
 ### Open source
 
